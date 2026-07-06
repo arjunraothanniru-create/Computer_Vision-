@@ -1,5 +1,6 @@
 *.pt
-__pycache__/
 .vscode/
+__pycache__/
+*.pyc
 runs/
-training/DATASET/
+training/DATASET/code .gitignore
