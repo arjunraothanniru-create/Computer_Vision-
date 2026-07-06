@@ -1,0 +1,5 @@
+*.pt
+__pycache__/
+.vscode/
+runs/
+training/DATASET/
